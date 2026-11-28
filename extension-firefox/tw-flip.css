@@ -1,0 +1,13 @@
+/* Vibe Clips: отражение видео на Twitch. Флаг data-vqc-flip ставит tw-flip.js. */
+html[data-vqc-flip] [data-a-target="video-player"] video { transform: scaleX(-1) !important; }
+
+/* Кнопка в панели управления плеера, под размер кнопок Twitch */
+.vqc-tw-btn {
+  display: inline-flex; align-items: center; justify-content: center; flex: none;
+  width: 32px; height: 32px; padding: 0; border: 0; border-radius: 9000px;
+  background: transparent; color: #fff; cursor: pointer;
+}
+.vqc-tw-btn:hover { background: var(--color-background-button-text-hover, rgba(83, 83, 95, .48)); }
+.vqc-tw-btn:focus-visible { outline: 2px solid #fff; outline-offset: -2px; }
+.vqc-tw-btn svg { width: 20px; height: 20px; }
+.vqc-tw-btn[aria-pressed="true"] { color: #ff4fa3; }
